@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>D</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <div>
+            <img src="./img/Text.png" alt="">
+        </div>
+        <div class="links">
+            <a href="">Псевдоклассы</a>
+            <a href="">Псевдоэлементы</a>
+            <a href="">Контакты</a>
+            <button class="header_btn">Sing up</button>
+        </div>
+
+    </header>
+    <hr>
+    <main>
+        <section class="first">
+            <div class="text">
+                <h1>Псевдоклассы и псевдоэлементы в CSS:</h1>
+                <p>Псевдокласс → «Когда?» (наведён, нажат, выбран).
+                    Псевдоэлемент → «Какая часть?» (первая буква, первая строка, текст до или после элемента).</p>
+                <button class="header_btn">Начать обучение</button>
+            </div>
+            <div>
+                <img src="./img/Kae.png" alt="" width="442px">
+            </div>
+        </section>
+        <hr>
+        <section>
+            <h2 class="n">Псевдоклассы</h2>
+            <div class="praded">
+                <div class="box1">
+                    <p>:first-child & :last-child</p>
+                    <div class="box3">
+                        <p>Этот элемент стилизован через :first-child</p>
+                        <hr>
+                        <p>Обычный элемент списка</p>
+                        <hr>
+                        <p>Еще один элемент</p>
+                        <hr>
+                        <p>Этот элемент стилизован через :last-child</p>
+                    </div>
+                </div>
+                <div class="box2">
+                    <h2>:nth-child(odd/even)</h2>
+                        <div class="PAPA">
+                            <div>1 (Нечетный)</div>
+                            <div>2 (Четный)</div>
+                            <div>3 (Нечетный)</div>
+                            <div>4 (Четный)</div>
+                        </div>
+                </div>
+            </div>
+                <div class="box5">
+                    <h3>Интерактивность: :hover & :active</h3>
+                    <div class="box8">
+                        <div class="box6">Наведи на меня(:hover)</div>
+                        <div class="box7">Нажми на меня (:active)</div>
+                    </div>
+                </div>
+        </section>
+        <hr>
+        <section>
+            <h3 class="h3">Псевдоэлементы</h3>
+            <div class="Allbox">
+                <div class="box9">
+                <h2>◆Декор заголовка</h2> 
+                <p>Этот заголовок использует псевдоэлементы ::before
+                для символа и ::after для линии подчеркивания ниже.</p>
+                </div>
+                <div class="box10">
+                    <h3>Кастомные маркеры</h3>
+                    <p>Псевдоэлемент ::marker позволяет менять вид
+                    списков</p>
+                    <p>В этом примере мы заменили точки на синие
+                    стрелки</p>
+                    <p>Очень удобно для брендированных перечней</p>
+                </div>             
+            </div>
+                <div class="box11blin">
+                    <h4>ТИПОГРАФИКА С ::FIRST-LETTER</h4>
+                    <p>П
+                    севдоэлементы позволяют работать с текстом на микро-уровне. Первая буква этого параграфа
+                    автоматически становится большой и синей, а вся первая строка выделяется жирным начертанием. Это
+                    классический прием "буквицы", который пришел в веб-дизайн из традиционной печатной верстки книг и газет.</p>
+                </div>
+                <div class="box12"><p>Попробуй выделить этот текст мышкой, чтобы увидеть эффект ::selection!</p></div>
+        </section>
+        <section class="Allinput">
+            <div class="input_container">
+                <h1 class="yer">Связаться с нами</h1>
+                <p class="poderjka">Есть вопросы по CSS? Мы поможем.</p>
+                <form class="box13">
+                    <label for="name" class="labels">Ваше имя</label>
+                    <input type="text" placeholder="Иван Иванов">
+                    <br>
+                    <label for="email" class="labels">Электронная почта</label>
+                    <input type="email" placeholder="example@mail.ru">
+                    <br>
+                    <label for="name" class="labels">Сообщение</label>
+                    <input type="text" placeholder="Напишите ваш вопрос...">
+                    <br>
+                    <button style="width: 100%; background-color: #0059BB; color: white; margin-top: 20px; padding: 10px 0; border: none;">Отправить сообщение</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="boxlinks">
+        <img src="./img/Container (1).png" alt="">
+        <a href="">Documentation</a>
+        <a href="">Privacy Policy</a>
+        <a href="">Terms of Service</a>
+        <a href="">Github</a>
+        </div>
+    </footer>
+</body>
+
+</html>
